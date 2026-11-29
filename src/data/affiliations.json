@@ -1,33 +1,5 @@
 [
   {
-    "organization": "SPAR",
-    "organizationShort": null,
-    "url": "https://sparai.org/",
-    "location": null,
-    "categories": ["research"],
-    "displayTimeline": true,
-    "main": false,
-    "relationGroups": ["aisi"],
-    "metrics": {},
-    "collaborators": [],
-    "membership": null,
-    "alumnus": null,
-    "roles": [
-      {
-        "role": "Research Fellow",
-        "roleDetail": null,
-        "start": "2026-09",
-        "end": null,
-        "main": true,
-        "homepage": true,
-        "collaborators": [],
-        "description": "Research affiliate of [Lida Safety Research](https://lidasafety.org/), working on AI governance and social simulations.",
-        "url": null,
-        "location": null
-      }
-    ]
-  },
-  {
     "organization": "Constellation",
     "organizationShort": null,
     "url": "https://www.constellation.org/",
@@ -171,6 +143,34 @@
         "collaborators": [],
         "description": null,
         "url": null
+      }
+    ]
+  },
+  {
+    "organization": "SPAR",
+    "organizationShort": null,
+    "url": "https://sparai.org/",
+    "location": null,
+    "categories": ["research"],
+    "displayTimeline": true,
+    "main": false,
+    "relationGroups": ["aisi"],
+    "metrics": {},
+    "collaborators": [],
+    "membership": null,
+    "alumnus": null,
+    "roles": [
+      {
+        "role": "Research Fellow",
+        "roleDetail": null,
+        "start": "2026-09",
+        "end": null,
+        "main": true,
+        "homepage": true,
+        "collaborators": [],
+        "description": "Research affiliate of [Lida Safety Research](https://lidasafety.org/), working on AI governance and social simulations.",
+        "url": null,
+        "location": null
       }
     ]
   },
