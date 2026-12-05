@@ -105,8 +105,10 @@
     "affiliations": [
       "Human-Centered AI Lab, Georgia Tech"
     ],
-    "url": "https://arxiv.org/abs/2611.19698",
+    "url": "https://eilab.gatech.edu/capabilibara-v2/",
     "urls": [
+      { "title": "Project Page", "url": "https://eilab.gatech.edu/capabilibara-v2/" },
+      { "title": "arXiv", "url": "https://arxiv.org/abs/2611.19698" },
       { "title": "PDF", "url": "https://arxiv.org/pdf/2611.19698" },
       { "title": "OpenReview", "url": "https://openreview.net/forum?id=2BKWkoSSUt" },
       { "title": "NeurIPS", "url": "https://neurips.cc/virtual/2026/loc/sydney/161714" }
