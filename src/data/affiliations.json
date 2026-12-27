@@ -301,7 +301,7 @@
         "start": "2025-05",
         "end": "2025-08",
         "main": true,
-        "homepage": false,
+        "homepage": true,
         "collaborators": [],
         "description": "Intern on the RAPID Workloads team -- Rapid API Deployment.",
         "url": null,

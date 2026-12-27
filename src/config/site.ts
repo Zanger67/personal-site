@@ -83,22 +83,24 @@ export const footerLinks = [
 /** Footer links that should render, in declared order. */
 export const enabledFooterLinks: FooterLink[] = footerLinks.filter(l => l.enabled);
 
-// Homepage blocks. A section renders only when its switch is true AND it has
-// data to show (the page keeps its existing `length > 0` guards). A "preview"
-// section that funnels to a route also hides when that route is disabled.
-// Switching a flag off here force-hides the block regardless of data.
+// Homepage blocks, in page order. A section renders only when its switch is true
+// AND it has data to show. Switching a flag off here force-hides it regardless of
+// data.
 export const homeSections = {
-  places: false,       // map lives on /map (misc nav) only — keeps Works leading the homepage
-  // The merged highlights feed: every `main`-flagged project / paper / post,
-  // rendered with the same card the /works page uses. Replaces the separate
-  // Projects and Publications blocks; each category still needs its own route
-  // enabled above to contribute anything.
+  // "Selected publications" (every `main`-flagged paper) and the project cards
+  // together. Each category also needs its own route enabled above.
   works: true,
-  recentPosts: true,
-  friends: true,       // the "Misc." research-friends block
-  education: true,     // sidebar
-  affiliations: true,  // sidebar
-  languages: false,    // sidebar — hidden for now
+  projects: false,    // the row of three project cards (needs `works` too), hidden for now
+  // The two halves of "Experience & education"; the heading follows whichever
+  // is on. `affiliations` also covers the optional prose above the rows
+  // (src/content/sections/earlier.md; delete the file to go without it).
+  affiliations: true,
+  education: true,
+  recentPosts: true,  // "Blog"
+  // One-line rows under "Misc."; the heading goes when all three are off/empty.
+  places: true,       // cities pinned on the map, linking to /map
+  languages: false,   // hidden for now
+  friends: true,
 } as const;
 
 export type HomeSectionId = keyof typeof homeSections;
@@ -108,28 +110,27 @@ export function showHomeSection(id: HomeSectionId): boolean {
   return homeSections[id];
 }
 
-// Homepage "Research Friends" (Misc.) block display options.
+// Homepage friends row (under "Misc.") display options.
 export const friends = {
   // Render only each friend's first name (the first word of their registry
   // display-name) instead of their full name. Flip off to show full names.
   firstNameOnly: true,
 } as const;
 
-/** Should the friends block show first names only? */
+/** Should the friends row show first names only? */
 export function friendsFirstNameOnly(): boolean {
   return friends.firstNameOnly;
 }
 
-// Homepage sidebar "Affiliations" block display options.
+// Homepage experience rows display options.
 export const affiliationsBlock = {
   // Split the opted-in rows by whether they have ended: still-running rows
-  // lead as "Affiliations (current)", finished ones follow in a separate
-  // "Affiliations (past)" block. Flip off to keep every opted-in row — ended
-  // or not — in the single "Affiliations (current)" list.
+  // lead, finished ones follow as their own group after a small gap, most
+  // recently ended first. Flip off for a single list, newest start first.
   splitPast: false,
 } as const;
 
-/** Should ended homepage affiliation rows split into their own "past" block? */
+/** Should ended homepage experience rows split into their own group? */
 export function splitPastAffiliations(): boolean {
   return affiliationsBlock.splitPast;
 }
