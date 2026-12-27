@@ -6,4 +6,4 @@ I work on fun problems at [Applied Intuition](https://www.appliedintuition.com/)
 
 I find joy investigating curiosities of the world, the discoveries that we've yet to uncover. I love being aware that I'm surrounded by knowledge I don't yet know — knowledge that I, we, have yet to learn. Some of these areas include agent-based social simulations, organisational theory, governance, and AI control/sabotage detection.
 
-In my free time you'll find me disappearing into tree canopies, tending to my plants, making bouquets. Very low barrier to reach out — always love meeting new folks, offering perspective, and [chatting](/contact)!
+In my free time you'll find me disappearing into tree canopies, tending to my plants, making bouquets. Very low barrier to reach out — always love meeting new folks, offering perspective, and [chatting](/contact/)!
