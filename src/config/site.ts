@@ -88,7 +88,7 @@ export const enabledFooterLinks: FooterLink[] = footerLinks.filter(l => l.enable
 // section that funnels to a route also hides when that route is disabled.
 // Switching a flag off here force-hides the block regardless of data.
 export const homeSections = {
-  places: true,
+  places: false,       // map lives on /map (misc nav) only — keeps Works leading the homepage
   // The merged highlights feed: every `main`-flagged project / paper / post,
   // rendered with the same card the /works page uses. Replaces the separate
   // Projects and Publications blocks; each category still needs its own route
