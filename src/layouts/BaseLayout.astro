@@ -100,9 +100,9 @@ const gcEndpoint = goatCounterEndpoint();
     <MapleLeaf />
     <script is:inline>
       // Page transitions (exit half). The fade-IN on load is pure CSS
-      // (global.css: `main` runs the `page-enter` animation). Here we handle
+      // (global.css: `main` runs the `page-enter` animation; the header never fades). Here we handle
       // the fade-OUT: intercept clicks on internal links, add `is-leaving` to
-      // fade the page down, then navigate. Progressive enhancement — with JS
+      // fade the content down, then navigate. Progressive enhancement — with JS
       // off, links just navigate and only the CSS fade-in runs.
       (function () {
         var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -137,6 +137,7 @@ const gcEndpoint = goatCounterEndpoint();
 
           e.preventDefault();
           leaving = true;
+          document.documentElement.style.setProperty('--leave-from', getComputedStyle(document.querySelector('main')).opacity);
           document.documentElement.classList.add('is-leaving');
           setTimeout(function () { location.href = a.href; }, LEAVE_MS);
         }, false);
