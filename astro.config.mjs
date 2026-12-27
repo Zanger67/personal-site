@@ -10,6 +10,9 @@ export default defineConfig({
   markdown: {
     rehypePlugins: [[rehypeBaseLinks, { base }]],
   },
+  // Fetch an internal page as soon as its link is hovered or focused, so the click
+  // usually finds it already loaded.
+  prefetch: { prefetchAll: true },
   redirects: {
     // The Timeline now lives as a view inside /experience; keep the old URL alive.
     '/timeline': '/experience/',
